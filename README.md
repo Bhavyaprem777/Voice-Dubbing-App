@@ -2,7 +2,7 @@
 
 This project is a voice dubbing interface built using **React (Next.js)** and integrated with **Google Cloud APIs** to enable automatic dubbing of audio files into **Hindi**. It features file upload with animated transitions, AI-based voice processing, and playback + download options.
 
----
+--
 
 ## 🚀 Features
 
