@@ -57,7 +57,8 @@ This project is a voice dubbing interface built using **React (Next.js)** and in
 - **Deployment**: Live Demo: https://voice-dub.netlify.app/
 
 ---
-
+ ## 📸 Screenshots
+<img width="1094" height="623" alt="Screenshot 2026-12-12 195556" src="https://github.com/user-attachments/assets/ce368871-874e-4109-a05f-fe5bb8a8b4f7" />
 
 ---
 
